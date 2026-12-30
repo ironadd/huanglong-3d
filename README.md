@@ -1,8 +1,13 @@
-# 黄龙 · 五彩池与黄龙古寺
+# 黄龙 · 五彩池与黄龙古寺 ｜ Huanglong
 
-[在线游览](https://ironadd.github.io/huanglong-3d/) · [沿栈道走全程](https://ironadd.github.io/huanglong-3d/#gate/walk/8/0) · [下载 Blender 工程与 GLB](https://github.com/ironadd/huanglong-3d/releases/latest/download/huanglong-3d-models.zip)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/huanglong-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/huanglong-3d/releases/latest/download/huanglong-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从五彩池上方看梯形池群和黄龙古寺，实际场景的 Blender 渲染](docs/preview.jpg)
+沿 7.1 公里虚拟栈道穿过金沙铺地，绕五彩池看黄龙古寺。<br>
+[Circle the Five-Color Ponds](https://ironadd.github.io/huanglong-3d/#pools/walk/2/0) to see how the terraces step down the valley below Huanglong Temple. The longer boardwalk loop follows both banks.
+
+[![从五彩池上方看梯形池群和黄龙古寺，实际场景的 Blender 渲染](docs/preview.jpg)](https://ironadd.github.io/huanglong-3d/)
+
+[沿栈道走全程](https://ironadd.github.io/huanglong-3d/#gate/walk/8/0)
 
 从西岸进沟，沿着迎宾池和三道瀑口往上走。过了金沙铺地，滩面开始分成小池，水里的灌木在盆景池一段最密。步道经过黄龙中寺和黄龙古寺，在五彩池两侧绕成一圈，再从东侧林间回到沟口。
 
@@ -48,3 +53,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/huanglon
 - [五彩池望古寺](https://commons.wikimedia.org/wiki/File:Five-colored-Pond_and_Huanglong-temple_Huanglong_Sichuan_China.jpg)、[钙华边缘](https://commons.wikimedia.org/wiki/File:Huanglong_travertine_pools_with_temple.jpg)、[池畔栈道](https://commons.wikimedia.org/wiki/File:Huanglonggou_Pools.jpg)与[林间池水](https://commons.wikimedia.org/wiki/File:Huanglong_Mountain,_Sichuan_-_4069826249.jpg)仅作目视参考，照片未打包或用作贴图。
 - 地标定位参考 [Mapcarta](https://mapcarta.com/N1845186107) 的 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) 信息。
 - 原创代码与造型按 [MIT](LICENSE) 发布。地形与包含地形的导出模型须保留 [Copernicus 数据许可和声明](public/DATA.txt)。[Three.js 声明](public/THREE-LICENSE.txt) 另附。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/jiuzhaigou-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuzhaigou.webp" alt="九寨沟 · Jiuzhaigou"><br><strong>九寨沟</strong><br><sub>Jiuzhaigou</sub></a><br><a href="https://github.com/ironadd/jiuzhaigou-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/daocheng-yading-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/daocheng-yading.webp" alt="稻城亚丁 · Daocheng Yading"><br><strong>稻城亚丁</strong><br><sub>Daocheng Yading</sub></a><br><a href="https://github.com/ironadd/daocheng-yading-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/yulongxueshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/yulongxueshan.webp" alt="玉龙雪山 · Jade Dragon Snow Mountain"><br><strong>玉龙雪山</strong><br><sub>Jade Dragon Snow Mountain</sub></a><br><a href="https://github.com/ironadd/yulongxueshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
